@@ -2063,3 +2063,12 @@ h1, h2, h3, h4 {
     text-align: center;
   }
 }
+
+/* Reduce gap above Our Process */
+.projects-section {
+  padding-bottom: 24px;
+}
+
+.process-section {
+  padding-top: 24px;
+}
