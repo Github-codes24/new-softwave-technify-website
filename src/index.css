@@ -2158,3 +2158,21 @@ body {
     justify-content: center;
   }
 }
+
+@media (max-width: 768px) {
+  .top-utility-bar {
+    display: none;
+  }
+
+  .footer-grid {
+    text-align: center;
+  }
+
+  .footer .brand {
+    justify-content: center;
+  }
+
+  .footer-links {
+    align-items: center;
+  }
+}
