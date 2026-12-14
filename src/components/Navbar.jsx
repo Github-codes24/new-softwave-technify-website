@@ -88,7 +88,11 @@ export default function Navbar() {
       <div className="navbar">
         <div className="container navbar-inner">
           <a href="#home" className="brand">
-            <img src="/images/logo.png" alt="Softwave Technify" style={{ height: 42, width: 'auto', objectFit: 'contain' }} />
+            <img
+              src="/images/logo.png"
+              alt="Softwave Technify"
+              style={{ height: 52, width: 'auto', objectFit: 'contain', display: 'block' }}
+            />
           </a>
 
           <nav className="nav-links">

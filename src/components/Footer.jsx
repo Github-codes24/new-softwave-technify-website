@@ -6,11 +6,19 @@ export default function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div>
-            <div className="brand" style={{ color: '#ffffff', marginBottom: 12 }}>
+            <div className="brand" style={{ color: '#ffffff', marginBottom: 14 }}>
               <img
                 src="/images/logo.png"
                 alt="Softwave Technify"
-                style={{ height: 44, width: 'auto', objectFit: 'contain', background: '#ffffff', padding: '4px 10px', borderRadius: 8 }}
+                style={{
+                  height: 52,
+                  width: 'auto',
+                  objectFit: 'contain',
+                  display: 'block',
+                  background: '#ffffff',
+                  padding: '6px 14px',
+                  borderRadius: 10,
+                }}
               />
             </div>
             <p style={{ fontSize: '0.84rem', lineHeight: 1.6, color: '#94a3b8' }}>
