@@ -61,7 +61,7 @@ export default function ProcessAndTrustSection() {
       <section className="process-section">
         <div className="container">
           <div className="section-header">
-            <span className="section-pill">How We Work</span>
+            {/* <span className="section-pill">How We Work</span> */}
             <h2 className="section-title">Our Process</h2>
             <p className="section-subtitle">
               A proven 4-step workflow that turns your idea into a high-performing digital product.
@@ -121,7 +121,7 @@ export default function ProcessAndTrustSection() {
       <section className="trust-section">
         <div className="container">
           <div className="section-header">
-            <span className="section-pill">Why Softwave Technify</span>
+            {/* <span className="section-pill">Why Softwave Technify</span> */}
             <h2 className="section-title">Why Clients Trust Us</h2>
           </div>
 
