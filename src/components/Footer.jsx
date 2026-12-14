@@ -14,7 +14,7 @@ export default function Footer({ onOpenAuth }) {
               />
             </div>
             <p style={{ fontSize: '0.84rem', lineHeight: 1.6, color: '#94a3b8' }}>
-              SoftTech connects businesses with top-tier IT, Web, App, and BPO/KPO solutions while empowering partners to earn recurring commissions.
+              Softwave Technify connects businesses with top-tier IT, Web, App, and BPO/KPO solutions while empowering partners to earn recurring commissions.
             </p>
           </div>
 
@@ -26,24 +26,12 @@ export default function Footer({ onOpenAuth }) {
               <li><a href="#help">Help</a></li>
               <li><a href="#all-services">Services</a></li>
               <li>
-                <a
-                  href="#login"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onOpenAuth?.('login');
-                  }}
-                >
+                <a href="https://softwavetechnify.in/login" target="_blank" rel="noreferrer">
                   Login
                 </a>
               </li>
               <li>
-                <a
-                  href="#register"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onOpenAuth?.('register');
-                  }}
-                >
+                <a href="https://softwavetechnify.in/profiledetails" target="_blank" rel="noreferrer">
                   Register
                 </a>
               </li>
@@ -72,8 +60,8 @@ export default function Footer({ onOpenAuth }) {
         </div>
 
         <div className="footer-bottom">
-          <span>Designed and Developed by SoftTech Technologies Pvt Ltd</span>
-          <span>Copyright © 2026 SoftTech. All rights reserved.</span>
+          <span>Designed and Developed by Softwave Technify</span>
+          <span>Copyright © 2026 Softwave Technify. All rights reserved.</span>
         </div>
       </div>
     </footer>

@@ -50,16 +50,16 @@ export default function HeroSection() {
           <div>
             <div className="hero-eyebrow">
               <Sparkles size={14} color="#f97316" />
-              <span>Greater Nagpur&apos;s App &amp; Web Partner — Idea to Launch</span>
+              <span>Your App &amp; Web Development Partner — Idea to Launch</span>
             </div>
 
             <h1 className="hero-headline">
-              App Development Company in{' '}
-              <span className="hero-headline-accent">Nagpur</span>
+              App &amp; Web{' '}
+              <span className="hero-headline-accent">Development Company</span>
             </h1>
 
             <p className="hero-subtext">
-              SoftTech builds Android apps, iOS apps, React Native apps, Flutter apps, web apps, AI solutions, admin panels and backend systems for startups and growing businesses in Nagpur.
+              Softwave Technify builds Android apps, iOS apps, React Native apps, Flutter apps, web apps, AI solutions, admin panels and backend systems for startups and growing businesses.
             </p>
 
             <div className="hero-cta-row">
@@ -79,7 +79,7 @@ export default function HeroSection() {
               </div>
               <span className="hero-trust-divider">•</span>
               <span className="hero-trust-text">
-                <ShieldCheck size={15} color="#16a34a" /> Nagpur Office • Trusted by 150+ Clients
+                <ShieldCheck size={15} color="#16a34a" /> Trusted by 150+ Clients
               </span>
             </div>
           </div>

@@ -74,7 +74,7 @@ export default function AuthModal({ mode, onClose, onSwitchMode }) {
           {isLogin ? 'Welcome Back' : 'Create Partner Account'}
         </h3>
         <p style={{ fontSize: '0.84rem', color: '#64748b', marginBottom: 18 }}>
-          {isLogin ? 'Sign in to access your SoftTech dashboard.' : 'Register to start your journey with SoftTech.'}
+          {isLogin ? 'Sign in to access your Softwave Technify dashboard.' : 'Register to start your journey with Softwave Technify.'}
         </p>
 
         <form onSubmit={handleSubmit} className="contact-form">

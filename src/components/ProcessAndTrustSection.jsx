@@ -121,7 +121,7 @@ export default function ProcessAndTrustSection() {
       <section className="trust-section">
         <div className="container">
           <div className="section-header">
-            <span className="section-pill">Why SoftTech</span>
+            <span className="section-pill">Why Softwave Technify</span>
             <h2 className="section-title">Why Clients Trust Us</h2>
           </div>
 

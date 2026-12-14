@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Send, CheckCircle2, PhoneCall, Mail, MapPin } from 'lucide-react';
+import { Send, CheckCircle2, PhoneCall, Mail } from 'lucide-react';
 
 export default function ContactProjectSection() {
   const [form, setForm] = useState({
@@ -49,7 +49,7 @@ export default function ContactProjectSection() {
         <div className="contact-card">
           <div className="contact-info">
             <span className="section-pill">Get In Touch</span>
-            <h2>Start Your Project with SoftTech</h2>
+            <h2>Start Your Project with Softwave Technify</h2>
             <p>
               Have an idea for a website, mobile app, ERP, or digital solution? Share your requirements and our team will get back to you within 24 hours.
             </p>
@@ -72,13 +72,6 @@ export default function ContactProjectSection() {
                 <div>
                   <span className="quick-info-label">Email Us</span>
                   <span className="quick-info-val">info@softwavetechnify.in</span>
-                </div>
-              </div>
-              <div className="quick-info-item">
-                <div className="quick-info-icon"><MapPin size={16} /></div>
-                <div>
-                  <span className="quick-info-label">Office</span>
-                  <span className="quick-info-val">Nagpur, Maharashtra</span>
                 </div>
               </div>
             </div>

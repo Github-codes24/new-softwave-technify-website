@@ -1993,3 +1993,73 @@ h1, h2, h3, h4 {
   color: #2563eb;
   box-shadow: var(--shadow-sm);
 }
+
+/* Tighter Section Spacing & Full Mobile Responsiveness */
+.hero-mesh-bg {
+  padding: 36px 0 44px;
+}
+
+.stats-section {
+  padding: 16px 0 40px;
+}
+
+.tech-section,
+.services-section,
+.benefits-section,
+.process-section,
+.trust-section,
+.earning-section,
+.testimonials-section,
+.contact-section,
+.projects-section {
+  padding: 48px 0;
+}
+
+.section-header {
+  margin-bottom: 28px;
+}
+
+.expertise-strip {
+  margin-top: 28px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero-mesh-bg {
+    padding: 24px 0 32px;
+  }
+
+  .hero-headline {
+    font-size: 1.85rem;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .tech-section,
+  .services-section,
+  .benefits-section,
+  .process-section,
+  .trust-section,
+  .earning-section,
+  .testimonials-section,
+  .contact-section,
+  .projects-section {
+    padding: 36px 0;
+  }
+
+  .contact-card {
+    padding: 24px 18px;
+    gap: 24px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+  }
+}

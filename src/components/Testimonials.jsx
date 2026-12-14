@@ -17,7 +17,7 @@ const fallbackTestimonials = [
     role: 'Lead Generation Agent',
     rating: 5,
     quote:
-      'I was unsure initially, but the process is super simple and transparent. SoftTech’s dashboard gives me real-time updates on my referrals and payouts.',
+      'I was unsure initially, but the process is super simple and transparent. Softwave Technify’s dashboard gives me real-time updates on my referrals and payouts.',
     avatar: 'VS',
     color: '#8b5cf6',
   },

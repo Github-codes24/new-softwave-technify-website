@@ -261,7 +261,7 @@ export default function Navbar() {
 
           <div className="nav-actions">
             <a href="#contact" className="btn-gradient-blue" style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
-              Get Quote <ArrowUpRight size={15} />
+              Contact Us <ArrowUpRight size={15} />
             </a>
           </div>
         </div>

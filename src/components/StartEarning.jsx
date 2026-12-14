@@ -28,9 +28,9 @@ export default function StartEarning() {
       <div className="container">
         <div className="section-header">
           <span className="section-pill">Simple 3-Step Process</span>
-          <h2 className="section-title">Start Earning with SoftTech</h2>
+          <h2 className="section-title">Start Earning with Softwave Technify</h2>
           <p className="section-subtitle">
-            Join SoftTech and launch your affiliate journey in just three simple steps. No experience required!
+            Join Softwave Technify and launch your affiliate journey in just three simple steps. No experience required!
           </p>
         </div>
 
