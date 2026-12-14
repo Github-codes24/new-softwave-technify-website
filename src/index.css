@@ -2176,3 +2176,29 @@ body {
     align-items: center;
   }
 }
+
+/* Keep sticky navbar working on mobile & left-align footer sections */
+html,
+body {
+  overflow-x: clip;
+}
+
+@media (max-width: 768px) {
+  .navbar-wrapper {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+  }
+
+  .footer-grid {
+    text-align: left;
+  }
+
+  .footer .brand {
+    justify-content: flex-start;
+  }
+
+  .footer-links {
+    align-items: flex-start;
+  }
+}
