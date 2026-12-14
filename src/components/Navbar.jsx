@@ -8,6 +8,8 @@ import {
   ArrowUpRight,
   Mail,
   MessageCircle,
+  Menu,
+  X,
 } from 'lucide-react';
 
 const megaMenuColumns = [
@@ -63,6 +65,7 @@ const techMegaItems = [
 export default function Navbar() {
   const [servicesOpen, setServicesOpen] = useState(false);
   const [techOpen, setTechOpen] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
     <header className="navbar-wrapper">
@@ -264,11 +267,31 @@ export default function Navbar() {
           </nav>
 
           <div className="nav-actions">
-            <a href="#contact" className="btn-gradient-blue" style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+            <a href="#contact" className="btn-gradient-blue desktop-cta" style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
               Contact Us <ArrowUpRight size={15} />
             </a>
+            <button
+              type="button"
+              className="mobile-menu-toggle"
+              aria-label="Toggle menu"
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+            >
+              {mobileMenuOpen ? <X size={22} /> : <Menu size={22} />}
+            </button>
           </div>
         </div>
+
+        {mobileMenuOpen && (
+          <div className="mobile-nav-drawer">
+            <a href="#home" onClick={() => setMobileMenuOpen(false)}>Home</a>
+            <a href="#all-services" onClick={() => setMobileMenuOpen(false)}>Services</a>
+            <a href="#tech-stack" onClick={() => setMobileMenuOpen(false)}>Technologies</a>
+            <a href="#contact" onClick={() => setMobileMenuOpen(false)}>Contact</a>
+            <a href="#contact" className="btn-gradient-blue" style={{ textAlign: 'center' }} onClick={() => setMobileMenuOpen(false)}>
+              Contact Us
+            </a>
+          </div>
+        )}
       </div>
     </header>
   );

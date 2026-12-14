@@ -2072,3 +2072,89 @@ h1, h2, h3, h4 {
 .process-section {
   padding-top: 24px;
 }
+
+/* Complete Mobile & Tablet Responsiveness */
+html,
+body {
+  overflow-x: hidden;
+}
+
+.mobile-menu-toggle {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #f1f5f9;
+  color: #0f172a;
+  align-items: center;
+  justify-content: center;
+}
+
+.mobile-nav-drawer {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 20px 20px;
+  background: #ffffff;
+  border-top: 1px solid var(--border-light);
+}
+
+.mobile-nav-drawer a {
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+@media (max-width: 960px) {
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .mobile-nav-drawer {
+    display: flex;
+  }
+
+  .desktop-cta {
+    display: none !important;
+  }
+
+  .stats-grid,
+  .process-grid,
+  .trust-grid,
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projects-grid,
+  .benefits-grid,
+  .earning-steps,
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .top-utility-inner {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+  }
+
+  .stats-grid,
+  .process-grid,
+  .trust-grid,
+  .projects-grid,
+  .benefits-grid,
+  .earning-steps,
+  .testimonials-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-cta-row a {
+    width: 100%;
+    justify-content: center;
+  }
+}
