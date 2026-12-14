@@ -34,12 +34,12 @@ export default function Footer() {
               <li><a href="#help">Help</a></li>
               <li><a href="#all-services">Services</a></li>
               <li>
-                <a href="https://softwavetechnify.in/login" target="_blank" rel="noreferrer">
+                <a href="https://vendor.softwavetechnify.in/login" target="_blank" rel="noreferrer">
                   Login
                 </a>
               </li>
               <li>
-                <a href="https://softwavetechnify.in/profiledetails" target="_blank" rel="noreferrer">
+                <a href="https://vendor.softwavetechnify.in/profiledetails" target="_blank" rel="noreferrer">
                   Register
                 </a>
               </li>
