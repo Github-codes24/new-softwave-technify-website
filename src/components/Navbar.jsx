@@ -71,14 +71,14 @@ export default function Navbar() {
         <div className="container top-utility-inner">
           <span>Have a project in mind?</span>
           <div className="top-utility-links">
-            <a href="tel:+919876543210" className="utility-pill">
-              <Phone size={12} /> +91 98765 43210
+            <a href="tel:+918381009662" className="utility-pill">
+              <Phone size={12} /> +91-8381009662
             </a>
             <a href="#contact" className="utility-pill">
               <MessageCircle size={12} /> WhatsApp
             </a>
-            <a href="mailto:info@softtech.in" className="utility-pill">
-              <Mail size={12} /> info@softtech.in
+            <a href="mailto:info@softwavetechnify.in" className="utility-pill">
+              <Mail size={12} /> info@softwavetechnify.in
             </a>
           </div>
         </div>
@@ -88,8 +88,7 @@ export default function Navbar() {
       <div className="navbar">
         <div className="container navbar-inner">
           <a href="#home" className="brand">
-            <div className="brand-icon">ST</div>
-            <span>SoftTech</span>
+            <img src="/images/logo.png" alt="Softwave Technify" style={{ height: 42, width: 'auto', objectFit: 'contain' }} />
           </a>
 
           <nav className="nav-links">

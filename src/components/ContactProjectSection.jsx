@@ -64,14 +64,14 @@ export default function ContactProjectSection() {
                 <div className="quick-info-icon"><PhoneCall size={16} /></div>
                 <div>
                   <span className="quick-info-label">Call / WhatsApp</span>
-                  <span className="quick-info-val">+91 98765 43210</span>
+                  <span className="quick-info-val">+91-8381009662</span>
                 </div>
               </div>
               <div className="quick-info-item">
                 <div className="quick-info-icon"><Mail size={16} /></div>
                 <div>
                   <span className="quick-info-label">Email Us</span>
-                  <span className="quick-info-val">info@softtech.in</span>
+                  <span className="quick-info-val">info@softwavetechnify.in</span>
                 </div>
               </div>
               <div className="quick-info-item">
@@ -101,7 +101,7 @@ export default function ContactProjectSection() {
                 <label>Phone Number</label>
                 <input
                   type="tel"
-                  placeholder="+91 98765 43210"
+                  placeholder="+91-8381009662"
                   value={form.phone}
                   onChange={(e) => setForm({ ...form, phone: e.target.value })}
                 />

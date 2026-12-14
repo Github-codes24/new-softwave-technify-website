@@ -1,14 +1,17 @@
 import React from 'react';
 
-export default function Footer() {
+export default function Footer({ onOpenAuth }) {
   return (
     <footer className="footer">
       <div className="container">
         <div className="footer-grid">
           <div>
             <div className="brand" style={{ color: '#ffffff', marginBottom: 12 }}>
-              <div className="brand-icon">ST</div>
-              <span>SoftTech</span>
+              <img
+                src="/images/logo.png"
+                alt="Softwave Technify"
+                style={{ height: 44, width: 'auto', objectFit: 'contain', background: '#ffffff', padding: '4px 10px', borderRadius: 8 }}
+              />
             </div>
             <p style={{ fontSize: '0.84rem', lineHeight: 1.6, color: '#94a3b8' }}>
               SoftTech connects businesses with top-tier IT, Web, App, and BPO/KPO solutions while empowering partners to earn recurring commissions.
@@ -21,7 +24,29 @@ export default function Footer() {
               <li><a href="#home">Home</a></li>
               <li><a href="#contact">Contact</a></li>
               <li><a href="#help">Help</a></li>
-              <li><a href="#services">Services</a></li>
+              <li><a href="#all-services">Services</a></li>
+              <li>
+                <a
+                  href="#login"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onOpenAuth?.('login');
+                  }}
+                >
+                  Login
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#register"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onOpenAuth?.('register');
+                  }}
+                >
+                  Register
+                </a>
+              </li>
             </ul>
           </div>
 
